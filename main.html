@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>American River Restoration ($ARR) Token</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .hero-bg {
+            /* Using a reliable hosted image for the background */
+            background-image: url('https://images.pexels.com/photos/440731/pexels-photo-440731.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2');
+            background-size: cover;
+            background-position: center;
+        }
+        .tab-active {
+            border-bottom-color: #3b82f6; /* blue-500 */
+            color: #3b82f6;
+        }
+        .tab-inactive {
+            border-bottom-color: transparent;
+            color: #6b7280; /* gray-500 */
+        }
+        .glassmorphism {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        /* Responsive video embed */
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%; /* 16:9 aspect ratio */
+            height: 0;
+            overflow: hidden;
+            max-width: 100%;
+            background: #000;
+        }
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-white">
+
+    <!-- Header -->
+    <header class="fixed top-0 left-0 right-0 z-50 glassmorphism">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <!-- Using the new hosted logo URL -->
+                <img src="https://i.postimg.cc/c4NpFkrV/Screenshot-2025-08-22-094631.png" alt="ARR Logo" class="h-12 w-auto">
+                <span class="text-2xl font-bold text-white">ARR Token</span>
+            </div>
+            <nav class="hidden md:flex items-center space-x-6 text-lg">
+                <a href="https://arrusa.org/" target="_blank" class="hover:text-blue-400 transition duration-300">About ARR</a>
+                <a href="https://www.facebook.com/AmericanRiverRestoration/" target="_blank" class="hover:text-blue-400 transition duration-300">Facebook</a>
+                <a href="https://www.instagram.com/americanriverrestoration/" target="_blank" class="hover:text-blue-400 transition duration-300">Instagram</a>
+            </nav>
+            <div class="md:hidden">
+                <!-- Mobile menu button can be added here -->
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-bg min-h-screen flex items-center justify-center pt-20">
+            <div class="absolute inset-0 bg-black opacity-60"></div>
+            <div class="relative text-center text-white p-6 z-10">
+                <h1 class="text-4xl md:text-6xl lg:text-7xl font-extrabold mb-4 leading-tight">
+                    Restore the American River.
+                    <span class="block text-blue-400">Power the Change with $ARR.</span>
+                </h1>
+                <p class="text-lg md:text-xl max-w-3xl mx-auto mb-8 text-gray-200">
+                    The $ARR token is more than a digital asset; it's a direct lifeline to the conservation of the American River watershed. Join a revolutionary philanthropic movement on the Solana blockchain.
+                </p>
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                    <a href="https://liftoff.monster" target="_blank" class="w-full sm:w-auto bg-blue-600 hover:bg-blue-700 text-white font-bold py-4 px-8 rounded-lg text-lg transition duration-300 transform hover:scale-105 shadow-lg">
+                        Buy $ARR on Liftoff
+                    </a>
+                    <a href="https://stakenova.fun" target="_blank" class="w-full sm:w-auto bg-gray-700 hover:bg-gray-600 text-white font-bold py-4 px-8 rounded-lg text-lg transition duration-300 transform hover:scale-105 shadow-lg">
+                        Stake $ARR on Stakenova
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Content Tabs Section -->
+        <section id="content" class="bg-gray-800 py-16">
+            <div class="container mx-auto px-6">
+                <!-- Tab Navigation -->
+                <div class="border-b border-gray-700 mb-8">
+                    <nav class="flex justify-center -mb-px space-x-8" aria-label="Tabs">
+                        <button id="tab-home" class="whitespace-nowrap py-4 px-1 border-b-2 font-medium text-lg tab-active">Home</button>
+                        <button id="tab-tokenomics" class="whitespace-nowrap py-4 px-1 border-b-2 font-medium text-lg tab-inactive">Tokenomics</button>
+                        <button id="tab-gitbook" class="whitespace-nowrap py-4 px-1 border-b-2 font-medium text-lg tab-inactive">Gitbook</button>
+                    </nav>
+                </div>
+
+                <!-- Tab Content -->
+                <div id="content-home" class="tab-content">
+                    <!-- Mission Section -->
+                    <div class="grid md:grid-cols-2 gap-12 items-center mb-16">
+                        <div>
+                            <h2 class="text-3xl font-bold text-blue-400 mb-4">A Token with a Mission</h2>
+                            <p class="text-gray-300 mb-4">
+                                The American River is a vital ecosystem facing constant threats. The American River Restoration (ARR), a 501(c)(3) non-profit, works tirelessly to protect and restore this natural treasure through cleanups, habitat restoration, and community education.
+                            </p>
+                            <p class="text-gray-300">
+                                By purchasing and holding $ARR, you are directly funding these critical on-the-ground efforts. We leverage the speed and transparency of the Solana blockchain to ensure that contributions make a real, verifiable impact. This is the future of philanthropy—decentralized, community-driven, and transparent.
+                            </p>
+                        </div>
+                        <div class="rounded-lg overflow-hidden shadow-2xl">
+                            <!-- New image of ARR volunteers -->
+                            <img src="https://i.postimg.cc/yYmkGGn9/Screenshot-2025-08-22-095755.png" alt="ARR volunteers group photo after a river cleanup" class="w-full h-full object-cover">
+                        </div>
+                    </div>
+
+                    <!-- Video Section -->
+                    <div class="mb-16">
+                        <h2 class="text-3xl font-bold text-center mb-8">See The Impact</h2>
+                        <div class="max-w-4xl mx-auto rounded-lg overflow-hidden shadow-2xl">
+                            <div class="video-container">
+                                <iframe
+                                    src="https://www.youtube.com/embed/T3eHNNo1x5A"
+                                    title="YouTube video player"
+                                    frameborder="0"
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                                    allowfullscreen>
+                                </iframe>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- How it Works Section -->
+                    <div class="text-center">
+                        <h2 class="text-3xl font-bold mb-8">How It Works</h2>
+                        <div class="grid md:grid-cols-3 gap-8">
+                            <div class="bg-gray-900 p-6 rounded-lg shadow-lg">
+                                <h3 class="text-xl font-bold text-blue-400 mb-2">1. Launch & Liquidity</h3>
+                                <p class="text-gray-400">$ARR launches on Liftoff.monster with initial liquidity locked to ensure stability. An "Ultra" bonding curve is implemented to promote sustainable price growth and reward early supporters.</p>
+                            </div>
+                            <div class="bg-gray-900 p-6 rounded-lg shadow-lg">
+                                <h3 class="text-xl font-bold text-blue-400 mb-2">2. Stake & Earn</h3>
+                                <p class="text-gray-400">35% of the total supply is allocated to a staking pool on Stakenova.fun. Stake your $ARR to earn passive rewards while securing the network and showing long-term support for the mission.</p>
+                            </div>
+                            <div class="bg-gray-900 p-6 rounded-lg shadow-lg">
+                                <h3 class="text-xl font-bold text-blue-400 mb-2">3. Fund the Mission</h3>
+                                <p class="text-gray-400">A dedicated fund, managed by the ARR organization, directly supports operational needs—from organizing cleanups to purchasing restoration supplies. All transactions are transparent on the blockchain.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="content-tokenomics" class="tab-content hidden">
+                    <div class="text-center">
+                        <h2 class="text-3xl font-bold mb-2">Simplified Tokenomics</h2>
+                        <p class="text-gray-400 mb-8">A streamlined model for community growth and direct impact.</p>
+                        <div class="max-w-4xl mx-auto bg-gray-900 p-8 rounded-lg shadow-2xl">
+                            <div class="flex justify-between items-center mb-4 text-lg">
+                                <span class="font-bold">Total Supply:</span>
+                                <span>1,000,000,000 $ARR</span>
+                            </div>
+                            <div class="flex justify-between items-center mb-6 text-lg">
+                                <span class="font-bold">Network:</span>
+                                <span>Solana</span>
+                            </div>
+
+                            <!-- Simplified Allocation Bars -->
+                            <div class="space-y-6">
+                                <div>
+                                    <div class="flex justify-between mb-1">
+                                        <span class="text-base font-medium text-blue-400">Staking Rewards</span>
+                                        <span class="text-sm font-medium text-blue-400">35%</span>
+                                    </div>
+                                    <div class="w-full bg-gray-700 rounded-full h-4"><div class="bg-blue-500 h-4 rounded-full" style="width: 35%"></div></div>
+                                    <p class="text-left text-sm text-gray-400 mt-1">350,000,000 ARR allocated to the Stakenova.fun pool for community rewards.</p>
+                                </div>
+                                <div>
+                                    <div class="flex justify-between mb-1">
+                                        <span class="text-base font-medium text-green-400">Public Float & Liquidity</span>
+                                        <span class="text-sm font-medium text-green-400">65%</span>
+                                    </div>
+                                    <div class="w-full bg-gray-700 rounded-full h-4"><div class="bg-green-500 h-4 rounded-full" style="width: 65%"></div></div>
+                                     <p class="text-left text-sm text-gray-400 mt-1">650,000,000 ARR forms the circulating supply. Upon completion of the bonding curve, these tokens will be available on the open market, ensuring a decentralized, community-owned ecosystem.</p>
+                                </div>
+                            </div>
+                             <div class="mt-8 pt-6 border-t border-gray-700">
+                                <h3 class="text-xl font-bold text-center mb-4">Launch Parameters</h3>
+                                <ul class="text-left list-disc list-inside text-gray-300 space-y-2">
+                                    <li><span class="font-semibold text-white">Initial Liquidity:</span> 1 SOL, locked for 30 days. The team's operational fund is derived from this initial investment, which will be managed via a multi-sig wallet after the lockup period.</li>
+                                    <li><span class="font-semibold text-white">Bonding Curve:</span> Liftoff.monster 'Ultra' setting. This implements a significant burn on sells within the bonding curve period, creating a deflationary pressure and rewarding long-term holders.</li>
+                                    <li><span class="font-semibold text-white">Anti-Whale & Anti-Dump:</span> Features enabled on Liftoff to ensure a fair and stable launch environment.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="content-gitbook" class="tab-content hidden">
+                     <div class="max-w-4xl mx-auto text-left">
+                        <h2 class="text-3xl font-bold text-center mb-8">Gitbook: The $ARR Vision</h2>
+                        
+                        <div class="prose prose-invert prose-lg max-w-none text-gray-300">
+                            <h3 class="text-blue-400">1. Introduction: A New Model for Philanthropy</h3>
+                            <p>The traditional model of charitable giving often lacks transparency and direct community involvement. We believe blockchain technology can change that. The $ARR token represents a paradigm shift, creating a self-sustaining, community-governed ecosystem to fund the vital work of the American River Restoration. Our vision is to build a global community of supporters who are not just donors, but active participants in the conservation effort.</p>
+
+                            <h3 class="text-blue-400">2. The Challenge: Protecting the American River</h3>
+                            <p>The American River watershed is a critical natural resource, providing drinking water, recreational opportunities, and essential habitat for wildlife. However, it faces significant threats from pollution, invasive species, and climate change. American River Restoration (ARR) is on the front lines, but their efforts are limited by traditional funding channels. They need a consistent, reliable source of support to scale their impact.</p>
+
+                            <h3 class="text-blue-400">3. The Solution: The $ARR Token</h3>
+                            <p>The $ARR token, built on the high-speed, low-cost Solana blockchain, provides the solution. It offers several key advantages:</p>
+                            <ul>
+                                <li><strong>Transparent Funding:</strong> Every donation and expenditure can be tracked on the public ledger, ensuring complete transparency.</li>
+                                <li><strong>Community Governance:</strong> In the future, token holders will be able to vote on proposals for how treasury funds are used, giving the community a real say in the project's direction.</li>
+                                <li><strong>Incentivized Support:</strong> Through staking on Stakenova.fun, supporters can earn rewards, creating a symbiotic relationship where financial incentives align with philanthropic goals.</li>
+                                <li><strong>Global Reach:</strong> Anyone in the world can support the American River's restoration, breaking down geographical barriers to entry.</li>
+                            </ul>
+
+                            <h3 class="text-blue-400">4. Technology & Launch Strategy</h3>
+                            <p>We have partnered with best-in-class platforms to ensure a secure and successful launch:</p>
+                            <ul>
+                                <li><strong>Launchpad:</strong> Liftoff.monster provides a robust platform with features like locked liquidity, anti-whale mechanics, and a powerful bonding curve to foster a stable and fair market from day one.</li>
+                                <li><strong>Bonding Curve:</strong> We will utilize the 'Ultra' bonding curve, which burns a portion of tokens sold back to the platform. This is a deflationary mechanism that rewards holders and contributes to a steadily rising price floor over the initial 30-day period.</li>
+                                <li><strong>Staking:</strong> Stakenova.fun offers a secure and user-friendly platform for $ARR holders to stake their tokens and earn a share of the 350 million tokens allocated for rewards.</li>
+                            </ul>
+                            
+                            <h3 class="text-blue-400">5. The Partnership</h3>
+                            <p>This project is a direct partnership with the American River Restoration non-profit organization. The success of the token is directly tied to the success of the restoration mission. The project is designed to be fully decentralized, with the majority of the token supply entering public circulation after the initial launch phase to foster a true community-owned protocol.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900">
+        <div class="container mx-auto px-6 py-8 text-center text-gray-400">
+            <p>&copy; 2025 ARR Token Project. All Rights Reserved.</p>
+            <p class="text-sm mt-2">Disclaimer: $ARR is a cryptocurrency and is subject to market risks. Please do your own research before investing. This project is a philanthropic experiment and not financial advice.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Tab switching logic
+        const tabs = document.querySelectorAll('[id^="tab-"]');
+        const contents = document.querySelectorAll('[id^="content-"]');
+
+        tabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                const targetId = tab.id.replace('tab-', '');
+
+                // Update tab styles
+                tabs.forEach(t => {
+                    t.classList.remove('tab-active');
+                    t.classList.add('tab-inactive');
+                });
+                tab.classList.add('tab-active');
+                tab.classList.remove('tab-inactive');
+
+                // Show/hide content
+                contents.forEach(content => {
+                    if (content.id === `content-${targetId}`) {
+                        content.classList.remove('hidden');
+                    } else {
+                        content.classList.add('hidden');
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
